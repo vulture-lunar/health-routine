@@ -1,47 +1,67 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "xLDV1e1O0HM",
+      "title": "팔다리 근육이 적은 사람, 치매는 더 많이 생겼을까?",
+      "publishedAt": "2026-11-29T13:00:37+00:00",
+      "views": 1406,
+      "topics": [
+        "parents"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
+    },
+    {
+      "id": "qT5VEQBfPH8",
+      "title": "연말 술자리, 이것 하나만 지켜도 달랐다",
+      "publishedAt": "2026-11-29T09:00:18+00:00",
+      "views": 1481,
+      "topics": [],
+      "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
+    },
     {
       "id": "oXIlF-cm0XU",
       "title": "심장엔 좋았던 와인, 암에선 달랐다",
       "publishedAt": "2026-11-28T13:00:15+00:00",
-      "views": 1306,
+      "views": 1329,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "XgnWurokd6c",
       "title": "적게 마셔도 위험했던 술, 와인은 반대였다",
       "publishedAt": "2026-11-28T09:00:30+00:00",
-      "views": 940,
+      "views": 1179,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
       "title": "치매 막으려 먹은 바이러스 약, 결과는 반대였다",
       "publishedAt": "2026-11-27T09:00:15+00:00",
-      "views": 5,
+      "views": 8,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
       "title": "입술 물집이 같은 자리에 또 나는 이유",
       "publishedAt": "2026-11-26T09:00:37+00:00",
-      "views": 144,
+      "views": 146,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "ah8LmQofy9o",
@@ -52,7 +72,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -63,18 +83,18 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wN0epqkFI_o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "nAyZlysEWPY",
       "title": "외로움이 오래가면, 치매가 2명 중 1명꼴",
       "publishedAt": "2026-11-23T09:00:37+00:00",
-      "views": 1408,
+      "views": 1409,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nAyZlysEWPY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "7CCALN68pXA",
@@ -85,7 +105,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7CCALN68pXA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "DI8eC2hgcH8",
@@ -96,7 +116,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DI8eC2hgcH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "VPYqyIq6b5g",
@@ -107,7 +127,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VPYqyIq6b5g/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "NmUAfkcKdNI",
@@ -118,7 +138,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NmUAfkcKdNI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "sDq9SVSWnOY",
@@ -129,7 +149,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/sDq9SVSWnOY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "6_QSTHthS2c",
@@ -140,7 +160,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/6_QSTHthS2c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-11-29T22:03:39+00:00"
     },
     {
       "id": "GcZLfxpS0-0",
@@ -552,5 +572,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-11-28T22:03:19+00:00"
+  "updatedAt": "2026-11-29T22:03:39+00:00"
 };
