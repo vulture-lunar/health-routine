@@ -1,76 +1,76 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
     {
       "id": "WyEeyqHpRGA",
       "title": "걷기는 하는데, 근력운동은 어떻게 시작할까?",
       "publishedAt": "2026-11-30T13:00:23+00:00",
-      "views": 1371,
+      "views": 1374,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "70s5fKaCUGU",
       "title": "근육이 움직이면, 뇌에도 신호가 갈까?",
       "publishedAt": "2026-11-30T09:00:28+00:00",
-      "views": 956,
+      "views": 1066,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
       "title": "팔다리 근육이 적은 사람, 치매는 더 많이 생겼을까?",
       "publishedAt": "2026-11-29T13:00:37+00:00",
-      "views": 1409,
+      "views": 1410,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
       "title": "연말 술자리, 이것 하나만 지켜도 달랐다",
       "publishedAt": "2026-11-29T09:00:18+00:00",
-      "views": 1496,
+      "views": 1506,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
       "title": "심장엔 좋았던 와인, 암에선 달랐다",
       "publishedAt": "2026-11-28T13:00:15+00:00",
-      "views": 1331,
+      "views": 1330,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "XgnWurokd6c",
       "title": "적게 마셔도 위험했던 술, 와인은 반대였다",
       "publishedAt": "2026-11-28T09:00:30+00:00",
-      "views": 1217,
+      "views": 1218,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
       "title": "치매 막으려 먹은 바이러스 약, 결과는 반대였다",
       "publishedAt": "2026-11-27T09:00:15+00:00",
-      "views": 8,
+      "views": 9,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
@@ -81,18 +81,18 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "ah8LmQofy9o",
       "title": "3명 중 2명이 가진 바이러스, 치매와 연결됐다",
       "publishedAt": "2026-11-25T09:00:30+00:00",
-      "views": 1259,
+      "views": 1260,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -103,7 +103,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wN0epqkFI_o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "nAyZlysEWPY",
@@ -114,7 +114,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nAyZlysEWPY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "7CCALN68pXA",
@@ -125,18 +125,18 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7CCALN68pXA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "DI8eC2hgcH8",
       "title": "65세 넘어 독감 백신, 고용량으로 맞았더니 생긴 일",
       "publishedAt": "2026-11-21T15:00:18+00:00",
-      "views": 1369,
+      "views": 1372,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DI8eC2hgcH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "VPYqyIq6b5g",
@@ -147,7 +147,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VPYqyIq6b5g/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "NmUAfkcKdNI",
@@ -158,7 +158,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NmUAfkcKdNI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-01T05:35:55+00:00"
+      "viewsCheckedAt": "2026-12-02T12:58:41+00:00"
     },
     {
       "id": "sDq9SVSWnOY",
@@ -592,5 +592,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-01T05:35:55+00:00"
+  "updatedAt": "2026-12-02T12:58:41+00:00"
 };
