@@ -1,8 +1,19 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-06",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "OlY_2vrRZ9Q",
+      "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
+      "publishedAt": "2026-12-05T09:00:24+00:00",
+      "views": 43,
+      "topics": [
+        "bowel"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
+    },
     {
       "id": "mgIgrE0jMPE",
       "title": "밤새 아무것도 안 먹었는데, 아침 혈당은 왜 높을까요?",
@@ -12,7 +23,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -21,18 +32,18 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "70s5fKaCUGU",
       "title": "근육이 움직이면, 뇌에도 신호가 갈까?",
       "publishedAt": "2026-11-30T09:00:28+00:00",
-      "views": 1077,
+      "views": 1078,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -43,7 +54,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
@@ -52,7 +63,7 @@ const HEALTH_SHORTS = {
       "views": 1514,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
@@ -61,16 +72,16 @@ const HEALTH_SHORTS = {
       "views": 1330,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "XgnWurokd6c",
       "title": "적게 마셔도 위험했던 술, 와인은 반대였다",
       "publishedAt": "2026-11-28T09:00:30+00:00",
-      "views": 1224,
+      "views": 1225,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
@@ -81,29 +92,29 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
       "title": "입술 물집이 같은 자리에 또 나는 이유",
       "publishedAt": "2026-11-26T09:00:37+00:00",
-      "views": 147,
+      "views": 148,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "ah8LmQofy9o",
       "title": "3명 중 2명이 가진 바이러스, 치매와 연결됐다",
       "publishedAt": "2026-11-25T09:00:30+00:00",
-      "views": 1263,
+      "views": 1264,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -114,7 +125,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wN0epqkFI_o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "nAyZlysEWPY",
@@ -125,7 +136,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nAyZlysEWPY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "7CCALN68pXA",
@@ -136,7 +147,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7CCALN68pXA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "DI8eC2hgcH8",
@@ -147,7 +158,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DI8eC2hgcH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-05T22:12:30+00:00"
     },
     {
       "id": "VPYqyIq6b5g",
@@ -603,5 +614,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-04T22:23:16+00:00"
+  "updatedAt": "2026-12-05T22:12:30+00:00"
 };
