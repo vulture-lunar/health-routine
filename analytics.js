@@ -25,6 +25,17 @@
     try { window.clarity(command, ...values); }
     catch { /* A blocked analytics provider must never interrupt a sales link. */ }
   }
+  let journey = null;
+  if (page === "fortune") {
+    try {
+      journey = sessionStorage.getItem("link-journey-v1");
+      if (!/^[a-f0-9-]{36}$/.test(journey || "")) {
+        journey = crypto.randomUUID();
+        sessionStorage.setItem("link-journey-v1", journey);
+      }
+      record("identify", `lp-${journey}`);
+    } catch { /* Campaign labels still work if browser storage is unavailable. */ }
+  }
   record("set", "link_page", page);
   record("set", "link_page_name", names[page]);
   record("event", `링크_${names[page]}_방문`);
@@ -35,6 +46,13 @@
     if (event.type === "auxclick" && event.button !== 1) return;
     const link = event.target?.closest?.("a[data-track-link]");
     if (!link || !link.dataset.trackName) return;
+    if (page === "fortune" && journey && link.dataset.trackLink.startsWith("fortune-product-")) {
+      const destination = new URL(link.href);
+      if (destination.hostname === "www.cheonsirok.co.kr") {
+        destination.searchParams.set("lp_journey", journey);
+        link.href = destination.href;
+      }
+    }
     record("set", "link_click_id", link.dataset.trackLink);
     record("event", `링크_${names[page]}_${link.dataset.trackName}_클릭`);
   }

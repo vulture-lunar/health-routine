@@ -13,19 +13,20 @@ function harness(options = {}) {
     head: { append: tag => tags.push(tag) },
     addEventListener: (name, callback) => { (listeners[name] ||= []).push(callback); },
   };
-  const context = vm.createContext({ window, document, location: { hostname: options.hostname || 'vulture-lunar.github.io' }, navigator: options.navigator || {} });
+  const context = vm.createContext({ window, document, location: { hostname: options.hostname || 'vulture-lunar.github.io' }, navigator: options.navigator || {}, URL, sessionStorage: options.sessionStorage });
   function run() { vm.runInContext(source, context); }
   run();
   const calls = () => Array.from(window.clarity?.q || [], args => Array.from(args));
   const clicks = () => calls().filter(call => call[0] === 'event' && call[1].endsWith('_클릭'));
+  let lastLink;
   function activate({ type = 'click', button = 0, trusted = true, link = true } = {}) {
     const event = { type, button, isTrusted: trusted,
-      target: { closest: () => link ? { dataset: { trackLink: 'fortune-product-reunion', trackName: '재회비책' } } : null },
+      target: { closest: () => link ? (lastLink = { href: 'https://www.cheonsirok.co.kr/products/reunion?utm_source=destiny_edit', dataset: { trackLink: 'fortune-product-reunion', trackName: '재회비책' } }) : null },
       preventDefault: () => { throw new Error('Navigation was blocked'); },
     };
     (listeners[type] || []).forEach(callback => callback(event));
   }
-  return { tags, listeners, window, calls, clicks, activate, run };
+  return { tags, listeners, window, calls, clicks, activate, run, lastLink: () => lastLink };
 }
 test('loads the configured project once and records the correct page visit', () => {
   const h = harness();
@@ -67,3 +68,11 @@ test('a failing analytics provider cannot break the link activation', () => {
 });
 
 test('no project means no collection, with no fallback to a different project', () => { const h = harness({ projectId: '' }); assert.equal(h.tags.length, 0); assert.equal(h.calls().length, 0); });
+
+test('fortune clicks carry only the anonymous journey to the destination', () => {
+ const journey='57e811fe-36f4-4383-a477-e993719fd430';
+ const h=harness({page:'fortune',sessionStorage:{getItem:()=>journey}});h.activate();
+ assert.equal(new URL(h.lastLink().href).searchParams.get('lp_journey'),journey);
+ assert.ok(h.calls().some(c=>c[0]==='identify'&&c[1]===`lp-${journey}`));
+ assert.equal(h.clicks().length,1);
+});

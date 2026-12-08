@@ -28,7 +28,7 @@ config.readings.forEach(reading => {
   link.className = "card product-link";
   link.dataset.trackLink = `fortune-product-${reading.id}`;
   link.dataset.trackName = reading.title;
-  link.href = reading.url;
+  link.href = campaignProductUrl(reading.url, "fortune", reading.id);
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   link.setAttribute("aria-label", `${reading.title} 보기 (새 탭)`);
@@ -54,7 +54,7 @@ config.readings.forEach(reading => {
   share.className = "link-share";
   share.setAttribute("aria-label", `${reading.title} 링크 공유`);
   share.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>';
-  share.addEventListener("click", () => shareLink(reading.title, reading.url));
+  share.addEventListener("click", () => shareLink(reading.title, campaignProductUrl(reading.url, "fortune", reading.id)));
   row.append(link, share);
   listEl.append(row);
 });

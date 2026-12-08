@@ -219,7 +219,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 <link rel="stylesheet" href="theme.css?v=original-restored-20261124-1">
 <link rel="stylesheet" href="collection.css?v=choice-copy-20261125-1">
 <link rel="stylesheet" href="links.css?v=customer-copy-20261127-11">
-<script src="analytics.js?v=20261208-1" data-link-page="health" data-clarity-project="zpmcd0fo66" defer></script>
+<script src="analytics.js?v=purchase-20261208-2" data-link-page="health" data-clarity-project="zpmcd0fo66" defer></script>
 </head>
 <body>
 
@@ -317,6 +317,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 <dialog class="sheet" id="sheet" aria-labelledby="sheet-title"></dialog>
 <dialog class="sheet product-sheet" id="product-sheet" aria-labelledby="product-guide-title"></dialog>
 
+<script src="campaign-links.js?v=20261208-1"></script>
 <script src="catalog-products.js?v=customer-copy-20261127-11"></script>
 <script src="concern-insights.js?v=recommendation-links-20261125-1"></script>
 <script src="shorts-data.js?v=8cfed0e90478"></script>
@@ -448,7 +449,7 @@ function renderGrid() {
   const list = PRODUCT_LINKS.filter(p => curCat === "all" || categoryProducts.has(p.id));
   gridEl.innerHTML = list.map(p => `
     <div class="link-row">
-      <a class="card product-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" data-catalog-id="${esc(p.id)}" data-track-link="health-product-${esc(p.id)}" data-track-name="${esc(p.name)}" aria-label="${esc(p.effect)} 판매 페이지 (새 탭)">
+      <a class="card product-link" href="${esc(campaignProductUrl(p.url, "health", p.id))}" target="_blank" rel="noopener noreferrer" data-catalog-id="${esc(p.id)}" data-track-link="health-product-${esc(p.id)}" data-track-name="${esc(p.name)}" aria-label="${esc(p.effect)} 판매 페이지 (새 탭)">
         <img class="routine-thumb" src="${esc(p.img)}" alt="${esc(p.imageAlt)}" width="64" height="64" loading="lazy" decoding="async">
         <span class="link-copy"><strong class="link-effect">${esc(p.effect)}</strong><span class="link-detail">${esc(p.detail)}</span></span>
       </a>
@@ -470,7 +471,7 @@ function prodCard(no, why, tags) {
       <div class="chips">${(guide ? guide.points : p.ings).slice(0, 3).map(i => `<span class="chip">${esc(i)}</span>`).join("")}</div>
     </div>
     ${guide ? `<p class="product-audience"><b>이럴 때 살펴보세요</b>${esc(guide.audience[0])}</p>` : p.hf ? `<p class="hf-text"><b>식약처 인정 기능성</b>${esc(p.hf)}</p>` : ""}
-    <div class="product-card-actions"><button type="button" class="product-info-button" data-product-id="${no}" aria-haspopup="dialog">특징·주의사항 보기</button><a class="btn" data-track-link="health-product-${esc(no)}" data-track-name="${esc(p.name)}" href="${p.url}" target="_blank" rel="noopener">판매처 보기 ↗</a></div>
+    <div class="product-card-actions"><button type="button" class="product-info-button" data-product-id="${no}" aria-haspopup="dialog">특징·주의사항 보기</button><a class="btn" data-track-link="health-product-${esc(no)}" data-track-name="${esc(p.name)}" href="${esc(campaignProductUrl(p.url, "health", no))}" target="_blank" rel="noopener">판매처 보기 ↗</a></div>
   </div>`;
 }
 
@@ -521,7 +522,7 @@ function openProduct(id) {
     <section class="guide-section"><h4>섭취 방법과 구성</h4><p>${esc(guide.usage)}</p><p class="guide-small-note">${esc(guide.unit)} · 구매한 제품의 최신 표시사항을 우선 확인해 주세요.</p></section>
     ${guide.cautionSource && guide.cautions.length ? `<section class="guide-section guide-cautions"><h4>선택 전에 꼭 확인하세요</h4>${guide.allergens.length ? `<p class="guide-allergens">${esc(guide.allergens.join("·"))} 함유</p>` : ""}${list(guide.cautions)}<p class="guide-small-note"><a href="${esc(guide.cautionSource.url)}" target="_blank" rel="noopener noreferrer">${esc(guide.cautionSource.label)} ↗</a></p></section>` : ""}
     ${guide.sources.length ? `<details class="guide-sources"><summary>제품 표시정보·참고 자료</summary>${guide.sources.map(source => `<a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)} ↗</a>`).join("")}</details>` : ""}
-    ${p.url ? `<a class="btn guide-purchase" data-track-link="health-product-${esc(id)}" data-track-name="${esc(p.name)}" href="${p.url}" target="_blank" rel="noopener noreferrer">판매처에서 라벨·가격 확인 ↗</a>` : `<p class="guide-small-note">현재 제품 라벨과 판매처를 확인한 뒤 선택해 주세요.</p>`}
+    ${p.url ? `<a class="btn guide-purchase" data-track-link="health-product-${esc(id)}" data-track-name="${esc(p.name)}" href="${esc(campaignProductUrl(p.url, "health", id))}" target="_blank" rel="noopener noreferrer">판매처에서 라벨·가격 확인 ↗</a>` : `<p class="guide-small-note">현재 제품 라벨과 판매처를 확인한 뒤 선택해 주세요.</p>`}
   </div>`;
   const pointPanel = productSheet.querySelector("#product-point-panel");
   productSheet.querySelector(".product-keywords").addEventListener("click", event => {
@@ -733,7 +734,7 @@ const shareUrl = document.getElementById("share-url");
 const shareStatus = document.getElementById("share-status");
 function siteLink(id = "") {
   const product = PRODUCT_LINKS.find(p => `product-${p.id}` === id);
-  if (product) return product.url;
+  if (product) return campaignProductUrl(product.url, "health", product.id);
   const url = new URL(location.href);
   url.search = "";
   url.hash = id;
