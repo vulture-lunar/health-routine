@@ -1,18 +1,29 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "pyKJKzitluQ",
+      "title": "우유는 불편한데, 요거트는 왜 괜찮을까?",
+      "publishedAt": "2026-12-07T09:00:23+00:00",
+      "views": 139,
+      "topics": [
+        "gut"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+    },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 60,
+      "views": 1165,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
@@ -23,7 +34,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -32,18 +43,18 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "70s5fKaCUGU",
       "title": "근육이 움직이면, 뇌에도 신호가 갈까?",
       "publishedAt": "2026-11-30T09:00:28+00:00",
-      "views": 1078,
+      "views": 1080,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -54,16 +65,16 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
       "title": "연말 술자리, 이것 하나만 지켜도 달랐다",
       "publishedAt": "2026-11-29T09:00:18+00:00",
-      "views": 1514,
+      "views": 1516,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
@@ -72,16 +83,16 @@ const HEALTH_SHORTS = {
       "views": 1330,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "XgnWurokd6c",
       "title": "적게 마셔도 위험했던 술, 와인은 반대였다",
       "publishedAt": "2026-11-28T09:00:30+00:00",
-      "views": 1231,
+      "views": 1232,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
@@ -92,7 +103,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
@@ -103,18 +114,18 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "ah8LmQofy9o",
       "title": "3명 중 2명이 가진 바이러스, 치매와 연결됐다",
       "publishedAt": "2026-11-25T09:00:30+00:00",
-      "views": 1264,
+      "views": 1266,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -125,7 +136,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wN0epqkFI_o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "nAyZlysEWPY",
@@ -136,7 +147,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nAyZlysEWPY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "7CCALN68pXA",
@@ -147,7 +158,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7CCALN68pXA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
     },
     {
       "id": "DI8eC2hgcH8",
@@ -614,5 +625,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-06T22:16:49+00:00"
+  "updatedAt": "2026-12-08T04:03:26+00:00"
 };
