@@ -219,6 +219,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 <link rel="stylesheet" href="theme.css?v=original-restored-20261124-1">
 <link rel="stylesheet" href="collection.css?v=choice-copy-20261125-1">
 <link rel="stylesheet" href="links.css?v=customer-copy-20261127-11">
+<link rel="stylesheet" href="health-foil.css?v=20261209-1">
 <script src="analytics.js?v=purchase-20261208-2" data-link-page="health" data-clarity-project="zpmcd0fo66" defer></script>
 </head>
 <body>
@@ -235,6 +236,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 <main>
   <section class="hero" id="top">
     <div class="inner">
+      <img class="foil-landscape" src="assets/golden-landscape.jpg" alt="" width="1672" height="941" fetchpriority="high">
       <div class="collection-intro">
         <img class="profile-avatar" src="assets/channel-emblem.jpg" alt="백년 탐구생활 채널 프로필" width="96" height="96" fetchpriority="high">
         <h1>백년 탐구생활</h1>
@@ -319,6 +321,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 
 <script src="campaign-links.js?v=20261208-1"></script>
 <script src="catalog-products.js?v=customer-copy-20261127-11"></script>
+<script src="health-card-art.js?v=20261209-1"></script>
 <script src="concern-insights.js?v=recommendation-links-20261125-1"></script>
 <script src="shorts-data.js?v=c15e64d82ed9"></script>
 <script src="product-guides.js?v=point-aligned-20261125-1"></script>
@@ -447,14 +450,17 @@ filtersEl.innerHTML = CATS.map(c =>
 function renderGrid() {
   const categoryProducts = new Set(C.filter(c => c.cat === curCat).flatMap(c => c.picks.map(([id]) => String(id))));
   const list = PRODUCT_LINKS.filter(p => curCat === "all" || categoryProducts.has(p.id));
-  gridEl.innerHTML = list.map(p => `
+  gridEl.innerHTML = list.map(p => {
+    const art = HEALTH_CARD_ART[p.id];
+    return `
     <div class="link-row">
       <a class="card product-link" href="${esc(campaignProductUrl(p.url, "health", p.id))}" target="_blank" rel="noopener noreferrer" data-catalog-id="${esc(p.id)}" data-track-link="health-product-${esc(p.id)}" data-track-name="${esc(p.name)}" aria-label="${esc(p.effect)} 판매 페이지 (새 탭)">
-        <img class="routine-thumb" src="${esc(p.img)}" alt="${esc(p.imageAlt)}" width="64" height="64" loading="lazy" decoding="async">
+        <img class="routine-thumb" src="${esc(art?.src ?? p.img)}" alt="${esc(art?.alt ?? p.imageAlt)}" width="80" height="94" loading="lazy" decoding="async">
         <span class="link-copy"><strong class="link-effect">${esc(p.effect)}</strong><span class="link-detail">${esc(p.detail)}</span></span>
       </a>
       <button type="button" class="link-share" data-share-id="product-${esc(p.id)}" aria-label="${esc(p.effect)} 링크 공유"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></button>
-    </div>`).join("");
+    </div>`;
+  }).join("");
 }
 
 function prodCard(no, why, tags) {
