@@ -1,40 +1,51 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "0pwTtaZSqXo",
+      "title": "고구마는 같은데 혈당은 왜 다를까?",
+      "publishedAt": "2026-12-08T09:00:39+00:00",
+      "views": 36,
+      "topics": [
+        "meal"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+    },
     {
       "id": "pyKJKzitluQ",
       "title": "우유는 불편한데, 요거트는 왜 괜찮을까?",
       "publishedAt": "2026-12-07T09:00:23+00:00",
-      "views": 139,
+      "views": 237,
       "topics": [
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 1165,
+      "views": 1176,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
       "title": "밤새 아무것도 안 먹었는데, 아침 혈당은 왜 높을까요?",
       "publishedAt": "2026-12-03T09:00:30+00:00",
-      "views": 217,
+      "views": 219,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -43,7 +54,7 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "70s5fKaCUGU",
@@ -54,7 +65,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -65,7 +76,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
@@ -74,7 +85,7 @@ const HEALTH_SHORTS = {
       "views": 1516,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
@@ -83,7 +94,7 @@ const HEALTH_SHORTS = {
       "views": 1330,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "XgnWurokd6c",
@@ -92,7 +103,7 @@ const HEALTH_SHORTS = {
       "views": 1232,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
@@ -103,7 +114,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
@@ -114,7 +125,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "ah8LmQofy9o",
@@ -125,7 +136,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -136,7 +147,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wN0epqkFI_o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "nAyZlysEWPY",
@@ -147,7 +158,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nAyZlysEWPY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "7CCALN68pXA",
@@ -158,7 +169,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7CCALN68pXA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-08T04:03:26+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "DI8eC2hgcH8",
@@ -169,18 +180,18 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DI8eC2hgcH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-06T22:16:49+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "VPYqyIq6b5g",
       "title": "매일 걸어도, 뼈 만드는 신호는 그대로였던 이유",
       "publishedAt": "2026-11-21T09:00:23+00:00",
-      "views": 1449,
+      "views": 1450,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VPYqyIq6b5g/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-04T22:23:16+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "NmUAfkcKdNI",
@@ -230,24 +241,24 @@ const HEALTH_SHORTS = {
       "id": "kdQxAZS0XU8",
       "title": "골다공증 약, 뼈만 지킨다고 생각하셨죠?",
       "publishedAt": "2026-11-14T09:00:31+00:00",
-      "views": 410,
+      "views": 411,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kdQxAZS0XU8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "SOH3DgQ3yhs",
       "title": "땅콩 하루 두 줌, 60그램. 그냥 고소한 간식일까요? #건강상식 #음식 #건강관리",
       "publishedAt": "2026-11-13T09:00:21+00:00",
-      "views": 1716,
+      "views": 1731,
       "topics": [
         "vessel",
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/SOH3DgQ3yhs/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-27T23:16:03+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "gtfw18tVAHc",
@@ -278,7 +289,7 @@ const HEALTH_SHORTS = {
       "views": 6,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/5fpTWyORhYY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "1eBholT8ARI",
@@ -289,7 +300,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/1eBholT8ARI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "thu8TVrPafw",
@@ -311,7 +322,7 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/yN-d20RHhYI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "0kyN8OLbesY",
@@ -334,7 +345,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xE2xB_1cIGI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "W5ZZAvbaM3Q",
@@ -345,7 +356,7 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/W5ZZAvbaM3Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "FUvu7TdhyUI",
@@ -389,18 +400,18 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/GMbu4RE5w3k/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "4ZzH40vtbPA",
       "title": "심장을 20년 젊게 만들기",
-      "views": 1084,
+      "views": 1086,
       "publishedAt": "2026-08-11T02:00:17-07:00",
       "topics": [
         "vessel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/4ZzH40vtbPA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "lxsq1eGWCJ4",
@@ -433,7 +444,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/3pzZC_i5EQM/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBWc_iCwRoMCd79GqWCFbgjpTuyUg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "uD6OtDvy-fM",
@@ -444,7 +455,7 @@ const HEALTH_SHORTS = {
         "change"
       ],
       "thumbnail": "https://i.ytimg.com/vi/uD6OtDvy-fM/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLD5SUFi9hFMOUH2uN8msj64qdA-BA",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "mjYh_qsLxNY",
@@ -466,7 +477,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/qcakp3EEO4E/oar1.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLA_s0HHJxTH-x78OVGo_Q8LVKdNqQ",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "Zbn-oickhUw",
@@ -488,7 +499,7 @@ const HEALTH_SHORTS = {
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/z7_xu2Yd9fw/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBZ6XzeXCkj2EfDr0d4lieYh3t0pQ",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "d5RSIcCGmQo",
@@ -512,7 +523,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/vqRjXI5oor8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "oaleQg6V-Xg",
@@ -523,7 +534,7 @@ const HEALTH_SHORTS = {
         "throat"
       ],
       "thumbnail": "https://i.ytimg.com/vi/oaleQg6V-Xg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "eAZeIVJREVU",
@@ -539,24 +550,24 @@ const HEALTH_SHORTS = {
     {
       "id": "-gIbxY_b7S4",
       "title": "선크림 맹신하다가 피부암 걸립니다",
-      "views": 1543,
+      "views": 1544,
       "publishedAt": "2026-06-08T02:00:11-07:00",
       "topics": [
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/-gIbxY_b7S4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "7NITf6LWXs0",
       "title": "화장실 '이 시간' 넘기면 항문 이렇게 망가집니다",
-      "views": 1699,
+      "views": 1715,
       "publishedAt": "2026-05-21T02:00:08-07:00",
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7NITf6LWXs0/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "L1PEp2k5JDc",
@@ -567,7 +578,7 @@ const HEALTH_SHORTS = {
         "vessel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/L1PEp2k5JDc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "dS1Huqxp_YA",
@@ -578,7 +589,7 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dS1Huqxp_YA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "2w5JOMohrio",
@@ -605,13 +616,13 @@ const HEALTH_SHORTS = {
     {
       "id": "RP7Itk_vqA4",
       "title": "2주째 기침 중이라면 이 영상 꼭 보세요 감기가 아닌 ㄱㅎ신호 #건강관리 #건강상식 #기침 #감기 #결핵",
-      "views": 900,
+      "views": 901,
       "publishedAt": "2026-05-07T02:00:37-07:00",
       "topics": [
         "throat"
       ],
       "thumbnail": "https://i.ytimg.com/vi/RP7Itk_vqA4/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLC4_7NIWvwy5Ctr3B4DrB8YbQtEmw",
-      "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
+      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
     },
     {
       "id": "b93qZvfof50",
@@ -625,5 +636,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-08T04:03:26+00:00"
+  "updatedAt": "2026-12-09T01:12:09+00:00"
 };
