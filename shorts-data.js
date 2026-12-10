@@ -1,51 +1,62 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "nJiVV7oglKc",
+      "title": "갓 지은 밥보다 혈당 덜 올린 ‘이 밥’",
+      "publishedAt": "2026-12-09T09:00:34+00:00",
+      "views": 9,
+      "topics": [
+        "meal"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
+    },
     {
       "id": "0pwTtaZSqXo",
       "title": "고구마는 같은데 혈당은 왜 다를까?",
       "publishedAt": "2026-12-08T09:00:39+00:00",
-      "views": 36,
+      "views": 185,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "pyKJKzitluQ",
       "title": "우유는 불편한데, 요거트는 왜 괜찮을까?",
       "publishedAt": "2026-12-07T09:00:23+00:00",
-      "views": 237,
+      "views": 524,
       "topics": [
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 1176,
+      "views": 1181,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
       "title": "밤새 아무것도 안 먹었는데, 아침 혈당은 왜 높을까요?",
       "publishedAt": "2026-12-03T09:00:30+00:00",
-      "views": 219,
+      "views": 220,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -54,18 +65,18 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "70s5fKaCUGU",
       "title": "근육이 움직이면, 뇌에도 신호가 갈까?",
       "publishedAt": "2026-11-30T09:00:28+00:00",
-      "views": 1080,
+      "views": 1081,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -76,7 +87,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
@@ -85,7 +96,7 @@ const HEALTH_SHORTS = {
       "views": 1516,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
@@ -94,7 +105,7 @@ const HEALTH_SHORTS = {
       "views": 1330,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "XgnWurokd6c",
@@ -103,7 +114,7 @@ const HEALTH_SHORTS = {
       "views": 1232,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
@@ -114,7 +125,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
@@ -125,7 +136,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "ah8LmQofy9o",
@@ -136,7 +147,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -147,7 +158,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wN0epqkFI_o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-09T01:12:09+00:00"
+      "viewsCheckedAt": "2026-12-10T05:33:33+00:00"
     },
     {
       "id": "nAyZlysEWPY",
@@ -636,5 +647,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-09T01:12:09+00:00"
+  "updatedAt": "2026-12-10T05:33:33+00:00"
 };
