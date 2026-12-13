@@ -1,6 +1,6 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-13",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
     {
@@ -10,62 +10,62 @@ const HEALTH_SHORTS = {
       "views": 4,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tBMJ2TYHr8E/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "nJiVV7oglKc",
       "title": "갓 지은 밥보다 혈당 덜 올린 ‘이 밥’",
       "publishedAt": "2026-12-09T09:00:34+00:00",
-      "views": 14,
+      "views": 15,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "0pwTtaZSqXo",
       "title": "고구마는 같은데 혈당은 왜 다를까?",
       "publishedAt": "2026-12-08T09:00:39+00:00",
-      "views": 214,
+      "views": 215,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "pyKJKzitluQ",
       "title": "우유는 불편한데, 요거트는 왜 괜찮을까?",
       "publishedAt": "2026-12-07T09:00:23+00:00",
-      "views": 524,
+      "views": 525,
       "topics": [
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 1184,
+      "views": 1194,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
       "title": "밤새 아무것도 안 먹었는데, 아침 혈당은 왜 높을까요?",
       "publishedAt": "2026-12-03T09:00:30+00:00",
-      "views": 220,
+      "views": 221,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -74,47 +74,47 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "70s5fKaCUGU",
       "title": "근육이 움직이면, 뇌에도 신호가 갈까?",
       "publishedAt": "2026-11-30T09:00:28+00:00",
-      "views": 1087,
+      "views": 1088,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
       "title": "팔다리 근육이 적은 사람, 치매는 더 많이 생겼을까?",
       "publishedAt": "2026-11-29T13:00:37+00:00",
-      "views": 1411,
+      "views": 1412,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
       "title": "연말 술자리, 이것 하나만 지켜도 달랐다",
       "publishedAt": "2026-11-29T09:00:18+00:00",
-      "views": 1516,
+      "views": 1517,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
       "title": "심장엔 좋았던 와인, 암에선 달랐다",
       "publishedAt": "2026-11-28T13:00:15+00:00",
-      "views": 1330,
+      "views": 1331,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "XgnWurokd6c",
@@ -123,7 +123,7 @@ const HEALTH_SHORTS = {
       "views": 1232,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
@@ -134,18 +134,18 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
       "title": "입술 물집이 같은 자리에 또 나는 이유",
       "publishedAt": "2026-11-26T09:00:37+00:00",
-      "views": 148,
+      "views": 149,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "ah8LmQofy9o",
@@ -156,7 +156,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-11T07:30:13+00:00"
+      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -656,5 +656,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-11T07:30:13+00:00"
+  "updatedAt": "2026-12-13T05:52:06+00:00"
 };
