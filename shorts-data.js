@@ -1,6 +1,6 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-14",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
     {
@@ -10,7 +10,7 @@ const HEALTH_SHORTS = {
       "views": 4,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tBMJ2TYHr8E/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "nJiVV7oglKc",
@@ -21,40 +21,40 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "0pwTtaZSqXo",
       "title": "고구마는 같은데 혈당은 왜 다를까?",
       "publishedAt": "2026-12-08T09:00:39+00:00",
-      "views": 215,
+      "views": 216,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "pyKJKzitluQ",
       "title": "우유는 불편한데, 요거트는 왜 괜찮을까?",
       "publishedAt": "2026-12-07T09:00:23+00:00",
-      "views": 525,
+      "views": 527,
       "topics": [
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 1194,
+      "views": 1195,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
@@ -65,7 +65,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -74,7 +74,7 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "70s5fKaCUGU",
@@ -85,7 +85,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -96,7 +96,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
@@ -105,7 +105,7 @@ const HEALTH_SHORTS = {
       "views": 1517,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
@@ -114,16 +114,16 @@ const HEALTH_SHORTS = {
       "views": 1331,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "XgnWurokd6c",
       "title": "적게 마셔도 위험했던 술, 와인은 반대였다",
       "publishedAt": "2026-11-28T09:00:30+00:00",
-      "views": 1232,
+      "views": 1233,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/XgnWurokd6c/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "NSJaE-DqRYc",
@@ -134,7 +134,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/NSJaE-DqRYc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "dAvyMzJqCQE",
@@ -145,7 +145,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/dAvyMzJqCQE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "ah8LmQofy9o",
@@ -156,7 +156,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ah8LmQofy9o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-13T05:52:06+00:00"
+      "viewsCheckedAt": "2026-12-14T05:29:17+00:00"
     },
     {
       "id": "wN0epqkFI_o",
@@ -656,5 +656,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-13T05:52:06+00:00"
+  "updatedAt": "2026-12-14T05:29:17+00:00"
 };
