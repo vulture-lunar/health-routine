@@ -1,27 +1,47 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-17",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "WjEe2wON07s",
+      "title": "위고비·마운자로 살 빠지는 진짜 이유",
+      "publishedAt": "2026-12-16T09:00:25+00:00",
+      "views": 4,
+      "topics": [],
+      "thumbnail": "https://i.ytimg.com/vi/WjEe2wON07s/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
+    },
+    {
+      "id": "e2ChSQcBpqE",
+      "title": "장 속 유익균이 반기는 음식 6가지",
+      "publishedAt": "2026-12-16T00:00:29+00:00",
+      "views": 87,
+      "topics": [
+        "bowel"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/e2ChSQcBpqE/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
+    },
     {
       "id": "PtvFjl94y8o",
       "title": "베이글 대신 ‘이 아침’, 점심을 덜 먹었다",
       "publishedAt": "2026-12-15T09:00:38+00:00",
-      "views": 4,
+      "views": 31,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/PtvFjl94y8o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "XbJPV510rmI",
       "title": "치매처럼 자꾸 깜빡할 때, 놓치기 쉬운 ‘이 원인’",
       "publishedAt": "2026-12-14T09:00:09+00:00",
-      "views": 1,
+      "views": 2,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/XbJPV510rmI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "tBMJ2TYHr8E",
@@ -30,7 +50,7 @@ const HEALTH_SHORTS = {
       "views": 4,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tBMJ2TYHr8E/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "nJiVV7oglKc",
@@ -41,7 +61,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "0pwTtaZSqXo",
@@ -52,7 +72,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "pyKJKzitluQ",
@@ -63,18 +83,18 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 1195,
+      "views": 1199,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
@@ -85,7 +105,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -94,7 +114,7 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "70s5fKaCUGU",
@@ -105,7 +125,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -116,7 +136,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xLDV1e1O0HM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "qT5VEQBfPH8",
@@ -125,7 +145,7 @@ const HEALTH_SHORTS = {
       "views": 1517,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/qT5VEQBfPH8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "oXIlF-cm0XU",
@@ -134,7 +154,7 @@ const HEALTH_SHORTS = {
       "views": 1331,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/oXIlF-cm0XU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-15T11:53:14+00:00"
+      "viewsCheckedAt": "2026-12-16T22:31:22+00:00"
     },
     {
       "id": "XgnWurokd6c",
@@ -676,5 +696,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-15T11:53:14+00:00"
+  "updatedAt": "2026-12-16T22:31:22+00:00"
 };
