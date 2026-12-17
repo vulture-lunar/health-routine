@@ -33,8 +33,8 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20260128/3a78f3fca9843c82a3409cc2d8820122.png",
     "brand": "활력포션",
     "img": "assets/photos/after-fresh-breathing.jpg",
-    "effect": "환절기 코·목 관리",
-    "detail": "계절이 바뀔 때 먼저 챙기는 습관",
+    "effect": "맑은 숨 루틴",
+    "detail": "맑은 공기와 함께 챙기는 환절기 습관",
     "imageAlt": "상쾌한 공기를 편안히 들이마시는 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=77",
     "benefitReviewedAt": "2026-11-27"

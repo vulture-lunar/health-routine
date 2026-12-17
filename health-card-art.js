@@ -8,8 +8,8 @@ const HEALTH_CARD_ART = {
     "alt": "한 손을 들어 인사하는 심장 캐릭터"
   },
   "77": {
-    "src": "assets/health-organs/nose.jpg",
-    "alt": "열린 창가의 코 캐릭터"
+    "src": "assets/health-organs/fresh-air.jpg",
+    "alt": "열린 창가에서 맑은 공기를 즐기는 콧무리(콧물)와 수미(숨)"
   },
   "54": {
     "src": "assets/health-organs/brain.jpg",
