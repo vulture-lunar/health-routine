@@ -7,11 +7,11 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251209/e16e65f08472072444d79d7a318e6d08.png",
     "brand": "활력포션",
     "img": "assets/photos/after-comfortable-digestion.jpg",
-    "effect": "식후 속이 불편하세요?",
+    "effect": "식후 속이 무거우세요?",
     "detail": "양배추로 속을 챙겨요.",
     "imageAlt": "식사 후 편안한 표정으로 배에 손을 얹은 할아버지",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=74",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "75",
@@ -21,10 +21,10 @@ const PRODUCT_LINKS = [
     "brand": "활력포션",
     "img": "assets/photos/color-blood-pressure.jpg",
     "effect": "혈압·혈당 고민이세요?",
-    "detail": "콜레스테롤도 챙겨요.",
+    "detail": "콜레스테롤까지 챙겨요.",
     "imageAlt": "코랄색 상의를 입고 팔에 혈압계를 차는 중년 남성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=75",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "77",
@@ -37,7 +37,7 @@ const PRODUCT_LINKS = [
     "detail": "맑은 공기와 함께해요.",
     "imageAlt": "상쾌한 공기를 편안히 들이마시는 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=77",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "54",
@@ -46,11 +46,11 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251204/a2dc4095ac571176feaa9d9ae40b1509.png",
     "brand": "활력포션",
     "img": "assets/photos/color-sleep-mint.jpg",
-    "effect": "하루가 길었나요?",
-    "detail": "밤엔 편안히 쉬어 보세요.",
+    "effect": "밤에 쉬기 힘드세요?",
+    "detail": "편안한 밤을 챙겨요.",
     "imageAlt": "민트색 잠옷과 밝은 침구에서 편안히 잠든 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=54",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "59",
@@ -60,10 +60,10 @@ const PRODUCT_LINKS = [
     "brand": "활력포션",
     "img": "assets/photos/after-healthy-hair.jpg",
     "effect": "머리숱이 고민이세요?",
-    "detail": "모발 영양을 챙겨요.",
+    "detail": "모발 영양 루틴이에요.",
     "imageAlt": "풍성한 머리카락을 자연스럽게 정돈하는 남성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=59",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "72",
@@ -72,11 +72,11 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251204/a872935cee184bebffba44e63222819a.png",
     "brand": "활력포션",
     "img": "assets/photos/after-comfortable-throat.jpg",
-    "effect": "목을 많이 쓰셨나요?",
+    "effect": "목이 텁텁하신가요?",
     "detail": "도라지로 목을 챙겨요.",
     "imageAlt": "물을 마시며 편안하게 미소 짓는 남성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=72",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "51",
@@ -89,7 +89,7 @@ const PRODUCT_LINKS = [
     "detail": "식후 컨디션을 챙겨요.",
     "imageAlt": "식사 후 활기차게 가볍게 기지개를 켜는 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=51",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "49",
@@ -98,11 +98,11 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251209/4a02f587b70c861b41e2a707223b89da.png",
     "brand": "활력포션",
     "img": "assets/photos/light-pilates-pink.jpg",
-    "effect": "몸매가 신경 쓰이세요?",
+    "effect": "몸매가 고민되세요?",
     "detail": "가볍게 라인을 관리해요.",
     "imageAlt": "로즈 핑크 필라테스복을 입은 20대 성인 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=49",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "64",
@@ -115,7 +115,7 @@ const PRODUCT_LINKS = [
     "detail": "생기·탄력 루틴이에요.",
     "imageAlt": "거울을 보며 피부에 만족하는 표정의 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=64",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "rfq",
@@ -125,10 +125,10 @@ const PRODUCT_LINKS = [
     "brand": "활력포션",
     "img": "assets/photos/after-midlife-comfort.jpg",
     "effect": "중년 변화가 고민돼요?",
-    "detail": "여성 밸런스를 챙겨요.",
+    "detail": "여성 활력·균형을 챙겨요.",
     "imageAlt": "햇살과 바람을 즐기며 편안히 웃는 중년 여성",
     "benefitSource": "https://smartstore.naver.com/corevital/products/13562421497",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "col",
@@ -137,11 +137,11 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://shop-phinf.pstatic.net/20261116_133/1794789981255VflVY_PNG/128922801379521216_2138889105.png?type=f640",
     "brand": "코어바이탈",
     "img": "assets/photos/color-skin-hydration.jpg",
-    "effect": "세안 후 당김이 있나요?",
+    "effect": "피부가 건조하신가요?",
     "detail": "보습용 콜라겐이에요.",
     "imageAlt": "라일락색 상의를 입고 볼에 보습제를 바르는 여성",
     "benefitSource": "https://smartstore.naver.com/corevital/products/13871627589",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "fib",
@@ -150,11 +150,11 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://shop-phinf.pstatic.net/20260922_292/1790065025458kpSxl_PNG/36810030842292978_1227258030.png?type=f640",
     "brand": "코어바이탈",
     "img": "assets/photos/after-comfortable-bowel.jpg",
-    "effect": "배변이 불규칙한가요?",
+    "effect": "배변이 불편하세요?",
     "detail": "배변엔 식이섬유예요.",
     "imageAlt": "화장실 문가에서 편안한 표정으로 아랫배에 손을 얹은 남성",
     "benefitSource": "https://smartstore.naver.com/corevital/products/13764044888",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   },
   {
     "id": "off",
@@ -163,10 +163,10 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://shop-phinf.pstatic.net/20260206_255/1770350242336DxdB7_PNG/39009677042681135_1234439746.png?type=f640",
     "brand": "코어바이탈",
     "img": "assets/photos/color-portion-choice.jpg",
-    "effect": "식이섬유가 필요하세요?",
-    "detail": "식사에 섬유질을 더해요.",
+    "effect": "식후 간식이 당기세요?",
+    "detail": "식이섬유로 채워 보세요.",
     "imageAlt": "청록색 상의를 입고 배가 불러 간식을 사양하는 여성",
     "benefitSource": "https://smartstore.naver.com/corevital/products/13041480467",
-    "benefitReviewedAt": "2026-11-27"
+    "benefitReviewedAt": "2026-12-17"
   }
 ];
