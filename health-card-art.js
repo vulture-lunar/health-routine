@@ -20,16 +20,16 @@ const HEALTH_CARD_ART = {
     "alt": "큼직한 빗으로 머릿결을 정돈하는 캐릭터"
   },
   "72": {
-    "src": "assets/health-organs/care-throat-mask.jpg",
-    "alt": "민트색 마스크를 쓴 목 캐릭터와 휴지에 앉은 작은 가래 캐릭터"
+    "src": "assets/health-organs/care-mask-and-jelly.jpg",
+    "alt": "민트 마스크 캐릭터 옆에 휴지에 앉은 작은 연두색 가래 캐릭터"
   },
   "51": {
     "src": "assets/health-organs/care-after-meal.jpg",
     "alt": "빈 밥그릇 앞에서 볼을 괴고 나른한 표정을 짓는 췌장 캐릭터"
   },
   "49": {
-    "src": "assets/health-organs/care-line-mascots.jpg",
-    "alt": "노란 지방이와 분홍 근육이가 밴드로 함께 스트레칭하는 모습"
+    "src": "assets/health-organs/care-small-fat-mascot.jpg",
+    "alt": "커다란 분홍 운동화 옆에서 가볍게 뛰어오르는 작은 노란 지방이"
   },
   "64": {
     "src": "assets/health-organs/care-skin-ribbon.jpg",
