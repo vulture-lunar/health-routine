@@ -219,7 +219,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 <link rel="stylesheet" href="theme.css?v=original-restored-20261124-1">
 <link rel="stylesheet" href="collection.css?v=choice-copy-20261125-1">
 <link rel="stylesheet" href="links.css?v=customer-copy-20261127-11">
-<link rel="stylesheet" href="health-foil.css?v=20261217-2">
+<link rel="stylesheet" href="health-foil.css?v=20261217-3">
 <script src="analytics.js?v=purchase-20261208-2" data-link-page="health" data-clarity-project="zpmcd0fo66" defer></script>
 </head>
 <body>
@@ -454,10 +454,10 @@ function renderGrid() {
     return `
     <div class="link-row">
       <a class="card product-link" href="${esc(campaignProductUrl(p.url, "health", p.id))}" target="_blank" rel="noopener noreferrer" data-catalog-id="${esc(p.id)}" data-track-link="health-product-${esc(p.id)}" data-track-name="${esc(p.name)}" aria-label="${esc(p.effect)} 판매 페이지 (새 탭)">
-        <img class="routine-thumb" src="${esc(art?.src ?? p.img)}" alt="${esc(art?.alt ?? p.imageAlt)}" width="112" height="128" loading="lazy" decoding="async">
+        <span class="routine-thumb-frame"><img class="routine-thumb" src="${esc(art?.src ?? p.img)}" alt="${esc(art?.alt ?? p.imageAlt)}" width="112" height="128" loading="lazy" decoding="async"></span>
         <span class="link-copy"><strong class="link-effect">${esc(p.effect)}</strong><span class="link-detail">${esc(p.detail)}</span></span>
       </a>
-      <button type="button" class="link-share" data-share-id="product-${esc(p.id)}" aria-label="${esc(p.effect)} 링크 공유"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></button>
+      <button type="button" class="link-share" data-share-id="product-${esc(p.id)}" aria-label="${esc(p.effect)} 링크 공유"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m-4 4 4-4 4 4M7 11H5v9h14v-9h-2"/></svg></button>
     </div>`;
   }).join("");
 }
