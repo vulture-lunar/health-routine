@@ -28,8 +28,8 @@ const HEALTH_CARD_ART = {
     "alt": "빈 밥그릇 앞에서 볼을 괴고 나른한 표정을 짓는 췌장 캐릭터"
   },
   "49": {
-    "src": "assets/health-organs/care-fat-mascot-bounce.jpg",
-    "alt": "동그란 큰 지방이의 손짓에서 뛰어오르는 작은 지방이까지 곡선이 이어지는 모습"
+    "src": "assets/health-organs/care-fat-mascot-tape.jpg",
+    "alt": "동글한 노란 지방이가 두 손으로 분홍 줄자를 잡고 허리를 재는 모습"
   },
   "64": {
     "src": "assets/health-organs/care-skin-ribbon.jpg",
