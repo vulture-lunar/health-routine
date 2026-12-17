@@ -98,7 +98,7 @@ body {
   width: var(--foil-thumb-width);
   height: var(--foil-thumb-height);
   aspect-ratio: auto;
-  object-position: center top;
+  object-position: center 30%;
   border: 1px solid var(--foil-frame);
   border-radius: 4px;
 }

@@ -1,54 +1,54 @@
 const HEALTH_CARD_ART = {
   "74": {
-    "src": "assets/health-foil/74.jpg",
-    "alt": "편안한 인물과 금빛 위 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/stomach.jpg",
+    "alt": "따뜻한 머그잔을 든 위 캐릭터"
   },
   "75": {
-    "src": "assets/health-foil/75.jpg",
-    "alt": "공원에서 걷는 노년 남성과 심장 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/heart.jpg",
+    "alt": "한 손을 들어 인사하는 심장 캐릭터"
   },
   "77": {
-    "src": "assets/health-foil/77.jpg",
-    "alt": "열린 창가에서 숨을 들이쉬는 젊은 여성과 코 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/nose.jpg",
+    "alt": "열린 창가의 코 캐릭터"
   },
   "54": {
-    "src": "assets/health-foil/54.jpg",
-    "alt": "옆으로 누워 편히 잠든 남성과 수면 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/brain.jpg",
+    "alt": "작은 책 옆의 뇌 캐릭터"
   },
   "59": {
-    "src": "assets/health-foil/59.jpg",
-    "alt": "머릿결을 정리하는 긴 머리 여성과 모발 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/hair.jpg",
+    "alt": "빗을 든 머릿결 캐릭터"
   },
   "72": {
-    "src": "assets/health-foil/72.jpg",
-    "alt": "물을 한 모금 마시는 젊은 남성과 목 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/throat.jpg",
+    "alt": "물을 든 목과 기도 캐릭터"
   },
   "51": {
-    "src": "assets/health-foil/51.jpg",
-    "alt": "식사 뒤 식탁을 정리하는 중년 여성과 식후 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/pancreas.jpg",
+    "alt": "나무 숟가락을 든 췌장 캐릭터"
   },
   "49": {
-    "src": "assets/health-foil/49.jpg",
-    "alt": "옆구리 스트레칭을 하는 핑크 운동복 여성과 허리 라인 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/waist.jpg",
+    "alt": "핑크 운동복 차림의 허리 스트레칭 캐릭터"
   },
   "64": {
-    "src": "assets/health-foil/64.jpg",
-    "alt": "볼을 가볍게 만지는 단발 여성과 피부결 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/complexion.jpg",
+    "alt": "볼을 살피는 피부결 캐릭터"
   },
   "rfq": {
-    "src": "assets/health-foil/rfq.jpg",
-    "alt": "테라스에서 편히 쉬는 은발 중년 여성과 여성 밸런스 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/balance.jpg",
+    "alt": "균형 잡힌 저울을 든 캐릭터"
   },
   "col": {
-    "src": "assets/health-foil/col.jpg",
-    "alt": "팔을 부드럽게 감싸는 젊은 여성과 피부 수분 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/hydration.jpg",
+    "alt": "큰 물방울을 든 피부 보습 캐릭터"
   },
   "fib": {
-    "src": "assets/health-foil/fib.jpg",
-    "alt": "정원에서 가볍게 몸을 푸는 남성과 대장 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/large-intestine.jpg",
+    "alt": "손을 흔드는 대장 캐릭터"
   },
   "off": {
-    "src": "assets/health-foil/off.jpg",
-    "alt": "아침 식탁에서 천천히 식사하는 여성과 식이섬유 관리 표시 — 네이비·골드 페이퍼 아트"
+    "src": "assets/health-organs/small-intestine.jpg",
+    "alt": "식탁 위의 소장 캐릭터"
   }
 };
