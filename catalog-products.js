@@ -46,8 +46,8 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251204/a2dc4095ac571176feaa9d9ae40b1509.png",
     "brand": "활력포션",
     "img": "assets/photos/color-sleep-mint.jpg",
-    "effect": "편히 쉬고 싶은 밤이야?",
-    "detail": "편안한 밤 루틴이야.",
+    "effect": "하루가 길었어?",
+    "detail": "편하게 하루를 마무리해.",
     "imageAlt": "민트색 잠옷과 밝은 침구에서 편안히 잠든 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=54",
     "benefitReviewedAt": "2026-11-27"
@@ -85,8 +85,8 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251204/e1f1321fedc1c291f671224499553542.png",
     "brand": "활력포션",
     "img": "assets/photos/after-energized-after-meal.jpg",
-    "effect": "식후가 신경 쓰여?",
-    "detail": "양춘사로 식후를 챙겨 봐.",
+    "effect": "밥·빵·면을 자주 먹어?",
+    "detail": "그런 날 식후 관리를 챙겨.",
     "imageAlt": "식사 후 활기차게 가볍게 기지개를 켜는 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=51",
     "benefitReviewedAt": "2026-11-27"
@@ -98,8 +98,8 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251209/4a02f587b70c861b41e2a707223b89da.png",
     "brand": "활력포션",
     "img": "assets/photos/light-pilates-pink.jpg",
-    "effect": "가볍게 관리하고 싶어?",
-    "detail": "라인 관리를 시작해 봐.",
+    "effect": "몸매가 신경 쓰여?",
+    "detail": "가볍게 라인 관리해 봐.",
     "imageAlt": "로즈 핑크 필라테스복을 입은 20대 성인 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=49",
     "benefitReviewedAt": "2026-11-27"
@@ -111,8 +111,8 @@ const PRODUCT_LINKS = [
     "sourceImage": "https://ecimg.cafe24img.com/pg434b75783818095/conrolsc2/web/product/big/20251204/e84db472137e4bc71f6843fdcdd8a57f.png",
     "brand": "활력포션",
     "img": "assets/photos/after-radiant-skin.jpg",
-    "effect": "먹는 피부 관리 궁금해?",
-    "detail": "하루 한 알로 챙겨 봐.",
+    "effect": "바르는 관리만 해?",
+    "detail": "먹는 피부 관리도 챙겨 봐.",
     "imageAlt": "거울을 보며 피부에 만족하는 표정의 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=64",
     "benefitReviewedAt": "2026-11-27"
@@ -164,7 +164,7 @@ const PRODUCT_LINKS = [
     "brand": "코어바이탈",
     "img": "assets/photos/color-portion-choice.jpg",
     "effect": "식이섬유 챙기고 싶어?",
-    "detail": "평소 식사에 더해 봐.",
+    "detail": "식사에 섬유질을 더해 봐.",
     "imageAlt": "청록색 상의를 입고 배가 불러 간식을 사양하는 여성",
     "benefitSource": "https://smartstore.naver.com/corevital/products/13041480467",
     "benefitReviewedAt": "2026-11-27"
