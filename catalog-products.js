@@ -47,7 +47,7 @@ const PRODUCT_LINKS = [
     "brand": "활력포션",
     "img": "assets/photos/color-sleep-mint.jpg",
     "effect": "하루가 길었어?",
-    "detail": "편하게 하루를 마무리해.",
+    "detail": "밤엔 편안히 쉬어 봐.",
     "imageAlt": "민트색 잠옷과 밝은 침구에서 편안히 잠든 여성",
     "benefitSource": "https://www.vitalitypotion.co.kr/product/detail.html?product_no=54",
     "benefitReviewedAt": "2026-11-27"
