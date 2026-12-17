@@ -219,7 +219,7 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
 <link rel="stylesheet" href="theme.css?v=original-restored-20261124-1">
 <link rel="stylesheet" href="collection.css?v=choice-copy-20261125-1">
 <link rel="stylesheet" href="links.css?v=customer-copy-20261127-11">
-<link rel="stylesheet" href="health-foil.css?v=20261209-1">
+<link rel="stylesheet" href="health-foil.css?v=20261217-1">
 <script src="analytics.js?v=purchase-20261208-2" data-link-page="health" data-clarity-project="zpmcd0fo66" defer></script>
 </head>
 <body>
@@ -240,7 +240,6 @@ dialog.sheet::backdrop { background: rgba(23, 41, 31, .4); -webkit-backdrop-filt
       <div class="collection-intro">
         <img class="profile-avatar" src="assets/channel-emblem.jpg" alt="백년 탐구생활 채널 프로필" width="96" height="96" fetchpriority="high">
         <h1>백년 탐구생활</h1>
-        <p class="hero-copy">복잡한 건강 정보는 쉽게,<br>나에게 맞는 선택은 신중하게.</p>
         <p class="profile-description">내 고민에 맞는 건강 루틴, 지금 찾아보세요.</p>
       </div>
 
@@ -455,7 +454,7 @@ function renderGrid() {
     return `
     <div class="link-row">
       <a class="card product-link" href="${esc(campaignProductUrl(p.url, "health", p.id))}" target="_blank" rel="noopener noreferrer" data-catalog-id="${esc(p.id)}" data-track-link="health-product-${esc(p.id)}" data-track-name="${esc(p.name)}" aria-label="${esc(p.effect)} 판매 페이지 (새 탭)">
-        <img class="routine-thumb" src="${esc(art?.src ?? p.img)}" alt="${esc(art?.alt ?? p.imageAlt)}" width="80" height="94" loading="lazy" decoding="async">
+        <img class="routine-thumb" src="${esc(art?.src ?? p.img)}" alt="${esc(art?.alt ?? p.imageAlt)}" width="112" height="128" loading="lazy" decoding="async">
         <span class="link-copy"><strong class="link-effect">${esc(p.effect)}</strong><span class="link-detail">${esc(p.detail)}</span></span>
       </a>
       <button type="button" class="link-share" data-share-id="product-${esc(p.id)}" aria-label="${esc(p.effect)} 링크 공유"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></button>
