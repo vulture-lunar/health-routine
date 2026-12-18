@@ -1,18 +1,38 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "bLZwPRz-ZNk",
+      "title": "머리카락이 자꾸 빠진다면, 식탁에서 챙겨볼 음식 6가지",
+      "publishedAt": "2026-12-18T15:00:08+00:00",
+      "views": 4,
+      "topics": [
+        "hair"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bLZwPRz-ZNk/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+    },
+    {
+      "id": "tGpEm_nsRi4",
+      "title": "가습기 옆 하얀 가루, 물에서 나왔다? 초음파식 가습기의 원리",
+      "publishedAt": "2026-12-18T09:00:32+00:00",
+      "views": 7,
+      "topics": [],
+      "thumbnail": "https://i.ytimg.com/vi/tGpEm_nsRi4/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+    },
     {
       "id": "vp6lifok2GY",
       "title": "오전 커피 vs 저녁 커피, 깊은 잠을 줄인 쪽은?",
       "publishedAt": "2026-12-17T09:00:29+00:00",
-      "views": 12,
+      "views": 39,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/vp6lifok2GY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "WjEe2wON07s",
@@ -21,7 +41,7 @@ const HEALTH_SHORTS = {
       "views": 5,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WjEe2wON07s/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "e2ChSQcBpqE",
@@ -32,16 +52,16 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e2ChSQcBpqE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "PtvFjl94y8o",
       "title": "베이글 대신 ‘이 아침’, 점심을 덜 먹었다",
       "publishedAt": "2026-12-15T09:00:38+00:00",
-      "views": 43,
+      "views": 45,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/PtvFjl94y8o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "XbJPV510rmI",
@@ -52,7 +72,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/XbJPV510rmI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "tBMJ2TYHr8E",
@@ -61,7 +81,7 @@ const HEALTH_SHORTS = {
       "views": 4,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tBMJ2TYHr8E/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "nJiVV7oglKc",
@@ -72,7 +92,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "0pwTtaZSqXo",
@@ -83,18 +103,18 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "pyKJKzitluQ",
       "title": "우유는 불편한데, 요거트는 왜 괜찮을까?",
       "publishedAt": "2026-12-07T09:00:23+00:00",
-      "views": 530,
+      "views": 531,
       "topics": [
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
@@ -105,7 +125,7 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
@@ -116,7 +136,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -125,18 +145,18 @@ const HEALTH_SHORTS = {
       "views": 1383,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WyEeyqHpRGA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "70s5fKaCUGU",
       "title": "근육이 움직이면, 뇌에도 신호가 갈까?",
       "publishedAt": "2026-11-30T09:00:28+00:00",
-      "views": 1088,
+      "views": 1089,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/70s5fKaCUGU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-17T19:34:22+00:00"
+      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
     },
     {
       "id": "xLDV1e1O0HM",
@@ -707,5 +727,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-17T19:34:22+00:00"
+  "updatedAt": "2026-12-18T19:33:48+00:00"
 };
