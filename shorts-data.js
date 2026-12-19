@@ -1,38 +1,60 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "N3kykZc_N4k",
+      "title": "다이어트 중 회식 잡혔다면? 시키기 좋은 메뉴 6가지",
+      "publishedAt": "2026-12-19T15:00:17+00:00",
+      "views": 207,
+      "topics": [
+        "light"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/N3kykZc_N4k/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
+    },
+    {
+      "id": "2zwrmkv-Qrk",
+      "title": "맨발로 잤을 때보다 더 빨리 잠든 이유 | 수면양말 실험",
+      "publishedAt": "2026-12-19T09:00:34+00:00",
+      "views": 1277,
+      "topics": [
+        "sleep"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2zwrmkv-Qrk/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
+    },
     {
       "id": "bLZwPRz-ZNk",
       "title": "머리카락이 자꾸 빠진다면, 식탁에서 챙겨볼 음식 6가지",
       "publishedAt": "2026-12-18T15:00:08+00:00",
-      "views": 4,
+      "views": 0,
       "topics": [
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/bLZwPRz-ZNk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "tGpEm_nsRi4",
       "title": "가습기 옆 하얀 가루, 물에서 나왔다? 초음파식 가습기의 원리",
       "publishedAt": "2026-12-18T09:00:32+00:00",
-      "views": 7,
+      "views": 54,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tGpEm_nsRi4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "vp6lifok2GY",
       "title": "오전 커피 vs 저녁 커피, 깊은 잠을 줄인 쪽은?",
       "publishedAt": "2026-12-17T09:00:29+00:00",
-      "views": 39,
+      "views": 41,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/vp6lifok2GY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "WjEe2wON07s",
@@ -41,7 +63,7 @@ const HEALTH_SHORTS = {
       "views": 5,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WjEe2wON07s/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "e2ChSQcBpqE",
@@ -52,7 +74,7 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e2ChSQcBpqE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "PtvFjl94y8o",
@@ -61,7 +83,7 @@ const HEALTH_SHORTS = {
       "views": 45,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/PtvFjl94y8o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "XbJPV510rmI",
@@ -72,7 +94,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/XbJPV510rmI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "tBMJ2TYHr8E",
@@ -81,7 +103,7 @@ const HEALTH_SHORTS = {
       "views": 4,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tBMJ2TYHr8E/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "nJiVV7oglKc",
@@ -92,7 +114,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "0pwTtaZSqXo",
@@ -103,7 +125,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0pwTtaZSqXo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "pyKJKzitluQ",
@@ -114,18 +136,18 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pyKJKzitluQ/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "OlY_2vrRZ9Q",
       "title": "변비에 좋다는 식이섬유, 다 같은 걸까요?",
       "publishedAt": "2026-12-05T09:00:24+00:00",
-      "views": 1199,
+      "views": 1203,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OlY_2vrRZ9Q/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "mgIgrE0jMPE",
@@ -136,7 +158,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgIgrE0jMPE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-18T19:33:48+00:00"
+      "viewsCheckedAt": "2026-12-19T19:01:35+00:00"
     },
     {
       "id": "WyEeyqHpRGA",
@@ -727,5 +749,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-18T19:33:48+00:00"
+  "updatedAt": "2026-12-19T19:01:35+00:00"
 };
