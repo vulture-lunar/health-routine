@@ -1,27 +1,47 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "MtSfjFr7lSo",
+      "title": "매일 먹는 아침이라면, 다시 볼 메뉴 6가지",
+      "publishedAt": "2026-12-21T15:00:30+00:00",
+      "views": 28,
+      "topics": [],
+      "thumbnail": "https://i.ytimg.com/vi/MtSfjFr7lSo/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
+    },
+    {
+      "id": "tf79sp20Izw",
+      "title": "머리카락 많이 안 빠지는데, 탈모가 진행 중일 수 있다고?",
+      "publishedAt": "2026-12-21T09:00:03+00:00",
+      "views": 11,
+      "topics": [
+        "hair"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tf79sp20Izw/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
+    },
     {
       "id": "-_BNGdajzwU",
       "title": "우리 아이 성장기 밥상에 올리기 좋은 음식 6가지",
       "publishedAt": "2026-12-20T15:00:23+00:00",
-      "views": 133,
+      "views": 157,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/-_BNGdajzwU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "UN6iey-48gM",
       "title": "전기장판 켜고 잤더니 오히려 잠을 설쳤다? | 잠잘 때 체온 이야기",
       "publishedAt": "2026-12-20T09:00:14+00:00",
-      "views": 1127,
+      "views": 1154,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UN6iey-48gM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "N3kykZc_N4k",
@@ -32,18 +52,18 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/N3kykZc_N4k/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "2zwrmkv-Qrk",
       "title": "맨발로 잤을 때보다 더 빨리 잠든 이유 | 수면양말 실험",
       "publishedAt": "2026-12-19T09:00:34+00:00",
-      "views": 1311,
+      "views": 1324,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/2zwrmkv-Qrk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "bLZwPRz-ZNk",
@@ -54,27 +74,27 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/bLZwPRz-ZNk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "tGpEm_nsRi4",
       "title": "가습기 옆 하얀 가루, 물에서 나왔다? 초음파식 가습기의 원리",
       "publishedAt": "2026-12-18T09:00:32+00:00",
-      "views": 100,
+      "views": 101,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tGpEm_nsRi4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "vp6lifok2GY",
       "title": "오전 커피 vs 저녁 커피, 깊은 잠을 줄인 쪽은?",
       "publishedAt": "2026-12-17T09:00:29+00:00",
-      "views": 41,
+      "views": 42,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/vp6lifok2GY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "WjEe2wON07s",
@@ -83,7 +103,7 @@ const HEALTH_SHORTS = {
       "views": 5,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WjEe2wON07s/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "e2ChSQcBpqE",
@@ -94,16 +114,16 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e2ChSQcBpqE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "PtvFjl94y8o",
       "title": "베이글 대신 ‘이 아침’, 점심을 덜 먹었다",
       "publishedAt": "2026-12-15T09:00:38+00:00",
-      "views": 45,
+      "views": 46,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/PtvFjl94y8o/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "XbJPV510rmI",
@@ -114,7 +134,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/XbJPV510rmI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "tBMJ2TYHr8E",
@@ -123,7 +143,7 @@ const HEALTH_SHORTS = {
       "views": 4,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tBMJ2TYHr8E/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "nJiVV7oglKc",
@@ -134,7 +154,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nJiVV7oglKc/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-20T19:07:45+00:00"
+      "viewsCheckedAt": "2026-12-21T22:25:27+00:00"
     },
     {
       "id": "0pwTtaZSqXo",
@@ -769,5 +789,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-20T19:07:45+00:00"
+  "updatedAt": "2026-12-21T22:25:27+00:00"
 };
