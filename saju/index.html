@@ -2,7 +2,40 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <!-- GA4: Destiny Edit landing page only -->
+  <script>
+    (() => {
+      if (location.hostname !== 'vulture-lunar.github.io' || navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+      const measurementId = 'G-R80KH2MCXG';
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+      document.head.appendChild(tag);
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      gtag('js', new Date());
+      document.addEventListener('DOMContentLoaded', () => {
+        gtag('config', measurementId, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      }, { once: true });
+      function trackProduct(event) {
+        if (!event.isTrusted || (event.type === 'click' && event.button !== 0) || (event.type === 'auxclick' && event.button !== 1)) return;
+        const link = event.target.closest && event.target.closest('#reading-list a[href]');
+        if (!link) return;
+        const url = new URL(link.href);
+        if (!['cheonsirok.co.kr', 'www.cheonsirok.co.kr'].includes(url.hostname)) return;
+        gtag('event', 'saju_product_click', {
+          send_to: measurementId,
+          product_name: link.dataset.trackName || url.pathname,
+          product_id: link.dataset.trackLink || url.pathname,
+          link_url: url.origin + url.pathname,
+          link_domain: url.hostname
+        });
+      }
+      document.addEventListener('click', trackProduct, true);
+      document.addEventListener('auxclick', trackProduct, true);
+    })();
+  </script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#08090b">
   <meta name="description" content="내 인생, 지금 어디로 가는 걸까? 사랑도 돈도 자꾸 마음에 걸리는 그 질문을 운명 에디트에서 만나보세요.">
   <meta property="og:type" content="website">
