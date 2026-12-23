@@ -1,27 +1,49 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "UiPyzXh2yPU",
+      "title": "주말에 이틀 몰아 잤는데, 회복 안 된 ‘이것’",
+      "publishedAt": "2026-12-23T09:00:03+00:00",
+      "views": 0,
+      "topics": [
+        "sleep"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UiPyzXh2yPU/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
+    },
+    {
+      "id": "FVa5__sH8QE",
+      "title": "배에 가스 차게 하는 음식 6가지",
+      "publishedAt": "2026-12-23T02:06:14+00:00",
+      "views": 10,
+      "topics": [
+        "gut"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FVa5__sH8QE/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
+    },
     {
       "id": "57gV-b77Mak",
       "title": "위가 싫어하는 식후 습관 6가지",
       "publishedAt": "2026-12-22T15:00:01+00:00",
-      "views": 23,
+      "views": 26,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/57gV-b77Mak/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "MEk6P6x0CY8",
       "title": "겨울에 바지만 벗으면 허벅지가 가렵고 붓는다면?",
       "publishedAt": "2026-12-22T09:00:28+00:00",
-      "views": 6,
+      "views": 11,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MEk6P6x0CY8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "MtSfjFr7lSo",
@@ -30,7 +52,7 @@ const HEALTH_SHORTS = {
       "views": 38,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MtSfjFr7lSo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "tf79sp20Izw",
@@ -41,7 +63,7 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tf79sp20Izw/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "-_BNGdajzwU",
@@ -50,18 +72,18 @@ const HEALTH_SHORTS = {
       "views": 159,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/-_BNGdajzwU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "UN6iey-48gM",
       "title": "전기장판 켜고 잤더니 오히려 잠을 설쳤다? | 잠잘 때 체온 이야기",
       "publishedAt": "2026-12-20T09:00:14+00:00",
-      "views": 1163,
+      "views": 1183,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UN6iey-48gM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "N3kykZc_N4k",
@@ -72,7 +94,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/N3kykZc_N4k/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "2zwrmkv-Qrk",
@@ -83,7 +105,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/2zwrmkv-Qrk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "bLZwPRz-ZNk",
@@ -94,16 +116,16 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/bLZwPRz-ZNk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "tGpEm_nsRi4",
       "title": "가습기 옆 하얀 가루, 물에서 나왔다? 초음파식 가습기의 원리",
       "publishedAt": "2026-12-18T09:00:32+00:00",
-      "views": 101,
+      "views": 103,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/tGpEm_nsRi4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "vp6lifok2GY",
@@ -114,7 +136,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/vp6lifok2GY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "WjEe2wON07s",
@@ -123,18 +145,18 @@ const HEALTH_SHORTS = {
       "views": 6,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/WjEe2wON07s/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "e2ChSQcBpqE",
       "title": "장 속 유익균이 반기는 음식 6가지",
       "publishedAt": "2026-12-16T00:00:29+00:00",
-      "views": 127,
+      "views": 132,
       "topics": [
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e2ChSQcBpqE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-22T20:43:01+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "PtvFjl94y8o",
@@ -403,12 +425,12 @@ const HEALTH_SHORTS = {
       "id": "GcZLfxpS0-0",
       "title": "못 잤다는 느낌, 그냥 착각으로 넘겨도 될까?",
       "publishedAt": "2026-11-17T09:00:24+00:00",
-      "views": 367,
+      "views": 368,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/GcZLfxpS0-0/hqdefault.jpg",
-      "viewsCheckedAt": "2026-11-28T22:03:19+00:00"
+      "viewsCheckedAt": "2026-12-23T20:28:33+00:00"
     },
     {
       "id": "kdQxAZS0XU8",
@@ -809,5 +831,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-22T20:43:01+00:00"
+  "updatedAt": "2026-12-23T20:28:33+00:00"
 };
