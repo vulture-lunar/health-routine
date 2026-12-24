@@ -2,6 +2,38 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- GA4: health landing page only; no health concerns or user identifiers -->
+<script>
+(function () {
+  if (location.hostname !== 'vulture-lunar.github.io' || !/^\/health-routine\/(?:index\.html)?$/.test(location.pathname) || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
+  const mid = 'G-YJ48HRVF9Z';
+  const locationForAnalytics = new URL(location.origin + location.pathname);
+  const incoming = new URLSearchParams(location.search);
+  for (const key of ['utm_source','utm_medium','utm_campaign','utm_content']) {
+    const val = incoming.get(key);
+    if (val && /^[a-zA-Z0-9_.-]{1,80}$/.test(val)) locationForAnalytics.searchParams.set(key,val);
+  }
+  const referrer = document.referrer ? new URL(document.referrer).origin : '';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + mid;
+  document.head.appendChild(tag);
+  gtag('js', new Date());
+  gtag('config', mid, {send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false, page_location:locationForAnalytics.href, page_referrer:referrer});
+  gtag('event','page_view',{page_location:locationForAnalytics.href,page_referrer:referrer,page_title:'백년 탐구생활'});
+  function productClick(e) {
+    if (!e.isTrusted || (e.type === 'auxclick' && e.button !== 1)) return;
+    const link = e.target.closest && e.target.closest('a[data-track-link^="health-product-"][href]');
+    if (!link) return;
+    gtag('event','health_product_click',{product_name:link.dataset.trackName || '',product_id:link.dataset.trackLink.slice('health-product-'.length),page_location:locationForAnalytics.href,page_referrer:referrer});
+  }
+  document.addEventListener('click', productClick, true);
+  document.addEventListener('auxclick', productClick, true);
+})();
+</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#071725">
 <meta property="og:type" content="website">
