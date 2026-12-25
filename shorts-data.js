@@ -1,40 +1,62 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "QyAm85IhbAM",
+      "title": "심장이 좋아하는 음식 6가지",
+      "publishedAt": "2026-12-25T12:00:21+00:00",
+      "views": 2,
+      "topics": [
+        "bowel"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/QyAm85IhbAM/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+    },
+    {
+      "id": "e3vaxIA8eNg",
+      "title": "뜨거운 물로 씻었는데 피부는 왜 더 당길까?",
+      "publishedAt": "2026-12-25T09:00:25+00:00",
+      "views": 171,
+      "topics": [
+        "skin"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/e3vaxIA8eNg/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+    },
     {
       "id": "9vQ6r6ypbT4",
       "title": "피부가 싫어하는 샤워 습관 6가지",
       "publishedAt": "2026-12-24T12:00:35+00:00",
-      "views": 45,
+      "views": 65,
       "topics": [
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9vQ6r6ypbT4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "ncsVXDcqlJg",
       "title": "방귀인지 똥인지 엉덩이는 어떻게 알까?",
       "publishedAt": "2026-12-24T09:00:31+00:00",
-      "views": 556,
+      "views": 982,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ncsVXDcqlJg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "UiPyzXh2yPU",
       "title": "주말에 이틀 몰아 잤는데, 회복 안 된 ‘이것’",
       "publishedAt": "2026-12-23T09:00:03+00:00",
-      "views": 4,
+      "views": 5,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UiPyzXh2yPU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "FVa5__sH8QE",
@@ -45,18 +67,18 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FVa5__sH8QE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "57gV-b77Mak",
       "title": "위가 싫어하는 식후 습관 6가지",
       "publishedAt": "2026-12-22T15:00:01+00:00",
-      "views": 27,
+      "views": 28,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/57gV-b77Mak/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "MEk6P6x0CY8",
@@ -65,7 +87,7 @@ const HEALTH_SHORTS = {
       "views": 18,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MEk6P6x0CY8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "MtSfjFr7lSo",
@@ -74,7 +96,7 @@ const HEALTH_SHORTS = {
       "views": 38,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MtSfjFr7lSo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "tf79sp20Izw",
@@ -85,27 +107,27 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tf79sp20Izw/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "-_BNGdajzwU",
       "title": "우리 아이 성장기 밥상에 올리기 좋은 음식 6가지",
       "publishedAt": "2026-12-20T15:00:23+00:00",
-      "views": 159,
+      "views": 160,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/-_BNGdajzwU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "UN6iey-48gM",
       "title": "전기장판 켜고 잤더니 오히려 잠을 설쳤다? | 잠잘 때 체온 이야기",
       "publishedAt": "2026-12-20T09:00:14+00:00",
-      "views": 1185,
+      "views": 1188,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UN6iey-48gM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "N3kykZc_N4k",
@@ -116,18 +138,18 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/N3kykZc_N4k/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "2zwrmkv-Qrk",
       "title": "맨발로 잤을 때보다 더 빨리 잠든 이유 | 수면양말 실험",
       "publishedAt": "2026-12-19T09:00:34+00:00",
-      "views": 1332,
+      "views": 1331,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/2zwrmkv-Qrk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "bLZwPRz-ZNk",
@@ -138,7 +160,7 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/bLZwPRz-ZNk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-24T20:29:37+00:00"
+      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
     },
     {
       "id": "tGpEm_nsRi4",
@@ -853,5 +875,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-24T20:29:37+00:00"
+  "updatedAt": "2026-12-25T20:26:43+00:00"
 };
