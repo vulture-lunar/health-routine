@@ -1,8 +1,28 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "E4L9Z40y0pk",
+      "title": "간이 싫어하는 달달한 간식 6가지",
+      "publishedAt": "2026-12-26T12:00:07+00:00",
+      "views": 13,
+      "topics": [
+        "meal"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/E4L9Z40y0pk/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+    },
+    {
+      "id": "UZc03PnTp3A",
+      "title": "스키장 다녀왔는데 왜 턱 밑까지 탔을까?",
+      "publishedAt": "2026-12-26T09:00:33+00:00",
+      "views": 0,
+      "topics": [],
+      "thumbnail": "https://i.ytimg.com/vi/UZc03PnTp3A/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+    },
     {
       "id": "QyAm85IhbAM",
       "title": "심장이 좋아하는 음식 6가지",
@@ -12,40 +32,40 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/QyAm85IhbAM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "e3vaxIA8eNg",
       "title": "뜨거운 물로 씻었는데 피부는 왜 더 당길까?",
       "publishedAt": "2026-12-25T09:00:25+00:00",
-      "views": 171,
+      "views": 436,
       "topics": [
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e3vaxIA8eNg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "9vQ6r6ypbT4",
       "title": "피부가 싫어하는 샤워 습관 6가지",
       "publishedAt": "2026-12-24T12:00:35+00:00",
-      "views": 65,
+      "views": 90,
       "topics": [
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9vQ6r6ypbT4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "ncsVXDcqlJg",
       "title": "방귀인지 똥인지 엉덩이는 어떻게 알까?",
       "publishedAt": "2026-12-24T09:00:31+00:00",
-      "views": 982,
+      "views": 1022,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ncsVXDcqlJg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "UiPyzXh2yPU",
@@ -56,18 +76,18 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UiPyzXh2yPU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "FVa5__sH8QE",
       "title": "배에 가스 차게 하는 음식 6가지",
       "publishedAt": "2026-12-23T02:06:14+00:00",
-      "views": 14,
+      "views": 15,
       "topics": [
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FVa5__sH8QE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "57gV-b77Mak",
@@ -78,16 +98,16 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/57gV-b77Mak/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "MEk6P6x0CY8",
       "title": "겨울에 바지만 벗으면 허벅지가 가렵고 붓는다면?",
       "publishedAt": "2026-12-22T09:00:28+00:00",
-      "views": 18,
+      "views": 21,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MEk6P6x0CY8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "MtSfjFr7lSo",
@@ -96,7 +116,7 @@ const HEALTH_SHORTS = {
       "views": 38,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MtSfjFr7lSo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "tf79sp20Izw",
@@ -107,27 +127,27 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tf79sp20Izw/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "-_BNGdajzwU",
       "title": "우리 아이 성장기 밥상에 올리기 좋은 음식 6가지",
       "publishedAt": "2026-12-20T15:00:23+00:00",
-      "views": 160,
+      "views": 163,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/-_BNGdajzwU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "UN6iey-48gM",
       "title": "전기장판 켜고 잤더니 오히려 잠을 설쳤다? | 잠잘 때 체온 이야기",
       "publishedAt": "2026-12-20T09:00:14+00:00",
-      "views": 1188,
+      "views": 1194,
       "topics": [
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UN6iey-48gM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "N3kykZc_N4k",
@@ -138,7 +158,7 @@ const HEALTH_SHORTS = {
         "light"
       ],
       "thumbnail": "https://i.ytimg.com/vi/N3kykZc_N4k/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-25T20:26:43+00:00"
+      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
     },
     {
       "id": "2zwrmkv-Qrk",
@@ -875,5 +895,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-25T20:26:43+00:00"
+  "updatedAt": "2026-12-26T19:18:32+00:00"
 };
