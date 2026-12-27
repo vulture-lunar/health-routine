@@ -1,18 +1,38 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "zV_7loCF2kY",
+      "title": "뼈가 좋아하는 음식 6가지",
+      "publishedAt": "2026-12-27T12:00:01+00:00",
+      "views": 1,
+      "topics": [
+        "parents"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zV_7loCF2kY/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
+    },
+    {
+      "id": "M1edU0boRIE",
+      "title": "추워서 덜덜 떨 때 지방은 ‘이걸’ 합니다",
+      "publishedAt": "2026-12-27T09:00:01+00:00",
+      "views": 6,
+      "topics": [],
+      "thumbnail": "https://i.ytimg.com/vi/M1edU0boRIE/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
+    },
     {
       "id": "E4L9Z40y0pk",
       "title": "간이 싫어하는 달달한 간식 6가지",
       "publishedAt": "2026-12-26T12:00:07+00:00",
-      "views": 13,
+      "views": 14,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/E4L9Z40y0pk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "UZc03PnTp3A",
@@ -21,7 +41,7 @@ const HEALTH_SHORTS = {
       "views": 0,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/UZc03PnTp3A/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "QyAm85IhbAM",
@@ -32,40 +52,40 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/QyAm85IhbAM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "e3vaxIA8eNg",
       "title": "뜨거운 물로 씻었는데 피부는 왜 더 당길까?",
       "publishedAt": "2026-12-25T09:00:25+00:00",
-      "views": 436,
+      "views": 782,
       "topics": [
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e3vaxIA8eNg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "9vQ6r6ypbT4",
       "title": "피부가 싫어하는 샤워 습관 6가지",
       "publishedAt": "2026-12-24T12:00:35+00:00",
-      "views": 90,
+      "views": 91,
       "topics": [
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9vQ6r6ypbT4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "ncsVXDcqlJg",
       "title": "방귀인지 똥인지 엉덩이는 어떻게 알까?",
       "publishedAt": "2026-12-24T09:00:31+00:00",
-      "views": 1022,
+      "views": 1028,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ncsVXDcqlJg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "UiPyzXh2yPU",
@@ -76,7 +96,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UiPyzXh2yPU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "FVa5__sH8QE",
@@ -87,7 +107,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FVa5__sH8QE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "57gV-b77Mak",
@@ -98,16 +118,16 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/57gV-b77Mak/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "MEk6P6x0CY8",
       "title": "겨울에 바지만 벗으면 허벅지가 가렵고 붓는다면?",
       "publishedAt": "2026-12-22T09:00:28+00:00",
-      "views": 21,
+      "views": 24,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MEk6P6x0CY8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "MtSfjFr7lSo",
@@ -116,7 +136,7 @@ const HEALTH_SHORTS = {
       "views": 38,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MtSfjFr7lSo/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "tf79sp20Izw",
@@ -127,16 +147,16 @@ const HEALTH_SHORTS = {
         "hair"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tf79sp20Izw/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "-_BNGdajzwU",
       "title": "우리 아이 성장기 밥상에 올리기 좋은 음식 6가지",
       "publishedAt": "2026-12-20T15:00:23+00:00",
-      "views": 163,
+      "views": 164,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/-_BNGdajzwU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-26T19:18:32+00:00"
+      "viewsCheckedAt": "2026-12-27T19:28:42+00:00"
     },
     {
       "id": "UN6iey-48gM",
@@ -895,5 +915,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-26T19:18:32+00:00"
+  "updatedAt": "2026-12-27T19:28:42+00:00"
 };
