@@ -14,6 +14,7 @@ const SAJU_PAGE = {
       "description": "나는 왜 늘 비슷한 선택을 할까?",
       "url": "https://www.cheonsirok.co.kr/products/jeongtong-saju",
       "image": "assets/jeongtong-saju.jpg",
+      "hoverGif": "assets/jeongtong-saju-hover.gif",
       "imageAlt": "정통사주 공식 상품 이미지",
       "sourceImage": "https://www.cheonsirok.co.kr/products/product-cards/jeongtong.webp"
     },

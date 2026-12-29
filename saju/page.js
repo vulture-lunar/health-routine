@@ -21,6 +21,7 @@ if (config.avatar) {
   document.getElementById("profile-mark").hidden = true;
 }
 const listEl = document.getElementById("reading-list");
+const allowHoverAnimation = matchMedia("(any-hover: hover) and (prefers-reduced-motion: no-preference)");
 config.readings.forEach(reading => {
   const row = document.createElement("div");
   row.className = "link-row";
@@ -48,7 +49,32 @@ config.readings.forEach(reading => {
   description.className = "link-detail";
   description.textContent = reading.description;
   copy.append(heading, description);
-  link.append(img, copy);
+  const media = document.createElement("span");
+  media.className = "reading-media";
+  media.append(img);
+  if (reading.hoverGif) {
+    const animation = document.createElement("img");
+    animation.className = "routine-thumb reading-animation";
+    animation.alt = "";
+    animation.hidden = true;
+    const stopAnimation = () => {
+      animation.hidden = true;
+      animation.removeAttribute("src");
+    };
+    animation.addEventListener("load", () => {
+      if (animation.hasAttribute("src")) animation.hidden = false;
+    });
+    animation.addEventListener("error", stopAnimation);
+    link.addEventListener("pointerenter", event => {
+      if (event.pointerType === "mouse" && allowHoverAnimation.matches) animation.src = reading.hoverGif;
+    });
+    link.addEventListener("pointerleave", stopAnimation);
+    allowHoverAnimation.addEventListener("change", () => {
+      if (!allowHoverAnimation.matches) stopAnimation();
+    });
+    media.append(animation);
+  }
+  link.append(media, copy);
   const share = document.createElement("button");
   share.type = "button";
   share.className = "link-share";
