@@ -1,18 +1,29 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
+    {
+      "id": "j3ooOgLiBbk",
+      "title": "혈관이 싫어하는 의외의 음식 6가지",
+      "publishedAt": "2026-12-31T03:00:24+00:00",
+      "views": 0,
+      "topics": [
+        "vessel"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/j3ooOgLiBbk/hqdefault.jpg",
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+    },
     {
       "id": "L_KUiMucLcI",
       "title": "하루 한 번 30분보다 식후 혈당이 덜 오른 걷기법",
       "publishedAt": "2026-12-30T09:00:27+00:00",
-      "views": 1112,
+      "views": 1187,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/L_KUiMucLcI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "cwwYMxDJUAA",
@@ -23,7 +34,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/cwwYMxDJUAA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "zV_7loCF2kY",
@@ -34,7 +45,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/zV_7loCF2kY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "M1edU0boRIE",
@@ -43,7 +54,7 @@ const HEALTH_SHORTS = {
       "views": 9,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/M1edU0boRIE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "E4L9Z40y0pk",
@@ -54,7 +65,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/E4L9Z40y0pk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "UZc03PnTp3A",
@@ -63,7 +74,7 @@ const HEALTH_SHORTS = {
       "views": 0,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/UZc03PnTp3A/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "QyAm85IhbAM",
@@ -74,7 +85,7 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/QyAm85IhbAM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "e3vaxIA8eNg",
@@ -85,7 +96,7 @@ const HEALTH_SHORTS = {
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e3vaxIA8eNg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "9vQ6r6ypbT4",
@@ -96,7 +107,7 @@ const HEALTH_SHORTS = {
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9vQ6r6ypbT4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "ncsVXDcqlJg",
@@ -107,7 +118,7 @@ const HEALTH_SHORTS = {
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ncsVXDcqlJg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "UiPyzXh2yPU",
@@ -118,7 +129,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UiPyzXh2yPU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "FVa5__sH8QE",
@@ -129,7 +140,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FVa5__sH8QE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "57gV-b77Mak",
@@ -140,16 +151,16 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/57gV-b77Mak/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "MEk6P6x0CY8",
       "title": "겨울에 바지만 벗으면 허벅지가 가렵고 붓는다면?",
       "publishedAt": "2026-12-22T09:00:28+00:00",
-      "views": 30,
+      "views": 32,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MEk6P6x0CY8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-30T21:06:22+00:00"
+      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
     },
     {
       "id": "MtSfjFr7lSo",
@@ -937,5 +948,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-30T21:06:22+00:00"
+  "updatedAt": "2026-12-31T21:14:14+00:00"
 };
