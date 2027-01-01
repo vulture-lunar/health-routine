@@ -1,29 +1,29 @@
 // Automatically refreshed public YouTube Shorts metadata; curated topics are preserved.
 const HEALTH_SHORTS = {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "channelId": "UCE9Si-9SKNSVv0HunJgyVuQ",
   "videos": [
     {
       "id": "j3ooOgLiBbk",
       "title": "혈관이 싫어하는 의외의 음식 6가지",
       "publishedAt": "2026-12-31T03:00:24+00:00",
-      "views": 0,
+      "views": 1,
       "topics": [
         "vessel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/j3ooOgLiBbk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "L_KUiMucLcI",
       "title": "하루 한 번 30분보다 식후 혈당이 덜 오른 걷기법",
       "publishedAt": "2026-12-30T09:00:27+00:00",
-      "views": 1187,
+      "views": 1199,
       "topics": [
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/L_KUiMucLcI/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "cwwYMxDJUAA",
@@ -34,27 +34,27 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/cwwYMxDJUAA/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "zV_7loCF2kY",
       "title": "뼈가 좋아하는 음식 6가지",
       "publishedAt": "2026-12-27T12:00:01+00:00",
-      "views": 9,
+      "views": 10,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/zV_7loCF2kY/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "M1edU0boRIE",
       "title": "추워서 덜덜 떨 때 지방은 ‘이걸’ 합니다",
       "publishedAt": "2026-12-27T09:00:01+00:00",
-      "views": 9,
+      "views": 10,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/M1edU0boRIE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "E4L9Z40y0pk",
@@ -65,7 +65,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/E4L9Z40y0pk/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "UZc03PnTp3A",
@@ -74,7 +74,7 @@ const HEALTH_SHORTS = {
       "views": 0,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/UZc03PnTp3A/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "QyAm85IhbAM",
@@ -85,7 +85,7 @@ const HEALTH_SHORTS = {
         "bowel"
       ],
       "thumbnail": "https://i.ytimg.com/vi/QyAm85IhbAM/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "e3vaxIA8eNg",
@@ -96,7 +96,7 @@ const HEALTH_SHORTS = {
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/e3vaxIA8eNg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "9vQ6r6ypbT4",
@@ -107,18 +107,18 @@ const HEALTH_SHORTS = {
         "skin"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9vQ6r6ypbT4/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "ncsVXDcqlJg",
       "title": "방귀인지 똥인지 엉덩이는 어떻게 알까?",
       "publishedAt": "2026-12-24T09:00:31+00:00",
-      "views": 1035,
+      "views": 1037,
       "topics": [
         "parents"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ncsVXDcqlJg/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "UiPyzXh2yPU",
@@ -129,7 +129,7 @@ const HEALTH_SHORTS = {
         "sleep"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UiPyzXh2yPU/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "FVa5__sH8QE",
@@ -140,7 +140,7 @@ const HEALTH_SHORTS = {
         "gut"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FVa5__sH8QE/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "57gV-b77Mak",
@@ -151,7 +151,7 @@ const HEALTH_SHORTS = {
         "meal"
       ],
       "thumbnail": "https://i.ytimg.com/vi/57gV-b77Mak/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "MEk6P6x0CY8",
@@ -160,7 +160,7 @@ const HEALTH_SHORTS = {
       "views": 32,
       "topics": [],
       "thumbnail": "https://i.ytimg.com/vi/MEk6P6x0CY8/hqdefault.jpg",
-      "viewsCheckedAt": "2026-12-31T21:14:14+00:00"
+      "viewsCheckedAt": "2027-01-01T21:37:06+00:00"
     },
     {
       "id": "MtSfjFr7lSo",
@@ -948,5 +948,5 @@ const HEALTH_SHORTS = {
       "viewsCheckedAt": "2026-11-26T23:32:30+00:00"
     }
   ],
-  "updatedAt": "2026-12-31T21:14:14+00:00"
+  "updatedAt": "2027-01-01T21:37:06+00:00"
 };
